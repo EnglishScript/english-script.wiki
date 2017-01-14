@@ -12,7 +12,7 @@ http://www.englishscript.com/
 
 ## IRC channel
 
-Server:  irc.freenode.net
+Server:  irc.freenode.net  
 Channel: #EnglishScript
 
 ## Facebook page
