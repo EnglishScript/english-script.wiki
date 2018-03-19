@@ -7,6 +7,7 @@ Alpha testing with less than 10 users.
 # Home page
 
 http://www.englishscript.com/
+http://www.alvinai.com/
 
 # Social forums
 
